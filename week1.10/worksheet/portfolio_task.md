@@ -16,7 +16,6 @@ Aire Bikes is the same city bike-hire scheme as last week's quiz. It has four ta
 A database diagram is provided to help you consider joins.
 
 ## How your queries are marked
-
 Your output must have:
 
 - the right rows: no missing rows and no extra rows
